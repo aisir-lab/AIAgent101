@@ -4,19 +4,56 @@ A comprehensive workshop for learning to build AI agents using LangChain and Oll
 
 ## 🚀 Features
 
-- **Progressive Learning**: Three exercises for basic agent development
+- **Progressive Learning**: Four exercises from basic to advanced agent development
 - **Local AI**: Uses Ollama for running LLMs locally (no API keys required)
 - **Real Datasets**: Includes Titanic, Iris, and Boston Housing datasets for practical examples
 - **Automated Setup**: Shell script for easy data download and setup
+- **Dev Container Ready**: One-click setup with pre-configured development environment
 
-## 📋 Prerequisites
+## � Dev Container Setup (Recommended)
 
+The easiest way to get started is using the pre-configured dev container:
+
+### Prerequisites for Dev Container
+- [VS Code](https://code.visualstudio.com/)
+- [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
+
+### Quick Start with Dev Container
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/aisir-lab/AIAgent101.git
+   cd AIAgent101
+   ```
+
+2. **Open in VS Code**:
+   ```bash
+   code .
+   ```
+
+3. **Reopen in Container**: When prompted, click "Reopen in Container" or use Command Palette: `Dev Containers: Reopen in Container`
+
+4. **Wait for setup**: The container will automatically install Ollama, pull the phi model, install Python dependencies, and download datasets.
+
+5. **Start coding**: Everything is ready! Run the exercises as described below.
+
+The dev container includes:
+- Python 3.9 with all required packages
+- Ollama with phi model pre-installed
+- VS Code extensions for Python and Jupyter
+- All datasets pre-downloaded
+- Port forwarding for Ollama access
+
+## 📋 Manual Installation (Alternative)
+
+If you prefer manual setup:
+
+### Prerequisites
 - Python 3.9+
 - Ollama installed and running
 - Git
 
 ### Installing Ollama
-
 ```bash
 # Install Ollama (Linux)
 curl -fsSL https://ollama.ai/install.sh | sh
@@ -28,7 +65,7 @@ ollama serve
 ollama pull phi
 ```
 
-## 🛠️ Installation
+### Setup Steps
 
 1. **Clone the repository**:
    ```bash
@@ -38,7 +75,7 @@ ollama pull phi
 
 2. **Install Python dependencies**:
    ```bash
-   pip install langchain langchain-community langchain-experimental duckduckgo-search
+   pip install langchain langchain-community langchain-experimental duckduckgo-search pandas numpy
    ```
 
 3. **Download datasets**:
