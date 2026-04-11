@@ -1,13 +1,14 @@
 {
   "name": "AI Agent Workshop",
-  "image": "mcr.microsoft.com/devcontainers/base:debian",
+  "image": "mcr.microsoft.com/devcontainers/base:bullseye",
 
   "features": {
     "ghcr.io/devcontainers/features/python:1": {
-      "version": "3.9"
+      "version": "3.11"
     },
     "ghcr.io/devcontainers/features/git:1": {},
-    "ghcr.io/devcontainers/features/github-cli:1": {}
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/common-utils:1": {}
   },
 
   "postCreateCommand": "bash .devcontainer/post-create.sh",

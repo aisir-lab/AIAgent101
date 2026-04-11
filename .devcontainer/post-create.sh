@@ -30,7 +30,7 @@ kill $OLLAMA_PID 2>/dev/null || true
 # Install Python dependencies
 echo "🐍 Installing Python dependencies..."
 pip install --upgrade pip
-pip install langchain langchain-community langchain-experimental duckduckgo-search pandas numpy
+pip install langchain langchain-community langchain-experimental duckduckgo-search pandas numpy openai
 
 # Make scripts executable
 echo "🔧 Making scripts executable..."
